@@ -4,11 +4,11 @@ Keras, Python
 
 ##Project Plan
 
-###1. supervised learning<br>
+###supervised learning<br>
 problem: dataset?<br>
 [Othello Championship Replays](http://emmettnicholas.com/othello)
 
-###2. project plan
+###project plan
 
 TODO                    | Date
 ------------------------|----
